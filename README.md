@@ -48,6 +48,7 @@ flowchart TB
 0. [Hoja de ruta por fases](docs/00-hoja-de-ruta.md)
 1. [Portátil como servidor de virtualización (Proxmox VE)](docs/01-servidor-proxmox-portatil.md)
    - [Alternativa usada: Proxmox sobre Debian 13](docs/01b-proxmox-sobre-debian.md)
+3. [Desplegar la web del proyecto ABP en Docker](docs/03-web-abp-docker.md) *(planificación provisional)*
 
 ## Qué he aprendido
 
@@ -62,4 +63,5 @@ flowchart TB
 ## Próximos pasos
 
 - **Fase 1:** acceso remoto seguro con Tailscale o WireGuard, DNS local y bloqueo de publicidad (AdGuard Home / Pi-hole), nombres `*.home.arpa`.
+- **Web del proyecto ABP:** alojar la web de clase (Python + BD en Docker Compose) en una VM Docker, con acceso por Tailscale y Cloudflare Tunnel: ver el [plan](docs/03-web-abp-docker.md).
 - Reverse proxy con HTTPS, monitorización, backups 3-2-1 e infraestructura como código: ver la [hoja de ruta](docs/00-hoja-de-ruta.md).

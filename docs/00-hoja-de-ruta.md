@@ -51,6 +51,7 @@ Cada fase tiene un entregable claro. Cuando se cierra, se escribe su `docs/NN-*.
 - 2–3 servicios útiles de verdad, por ejemplo: **Vaultwarden** (contraseñas), **Uptime Kuma** (estado de servicios), **Homepage/Homarr** (portal del lab), y uno "de ocio" (Jellyfin, Immich…).
 - Todos los `docker-compose.yml` versionados en el repo (sin secretos, usando `.env` ignorado por Git).
 - **Entregable:** servicios accesibles por `https://servicio.tudominio` dentro de casa/VPN + doc 03.
+- **Primer servicio real:** la web del proyecto ABP (Python + BD ya dockerizada) estrenará la VM Docker → [doc 03](03-web-abp-docker.md) *(hoja de ruta provisional)*.
 
 ### Fase 3 · Backups y monitorización (1–2 semanas)
 - **Backups programados** de VMs/LXC (vzdump o Proxmox Backup Server) a un disco externo, y una copia fuera de casa (nube barata o otro equipo): regla **3-2-1**.
